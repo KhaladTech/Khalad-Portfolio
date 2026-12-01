@@ -7,8 +7,8 @@
 const SITE = {
 
   /* ---------- Who you are ---------- */
-  name: "Khalad Alrayes",
-  nameAr: "خالد الريس",                      // TODO: check spelling
+  name: "Khlaad Alrayes",
+  nameAr: "خلاد الريس",                      // TODO: check spelling
   role: "DFIR & SOC Analyst",
   tagline: "Cybersecurity graduate reconstructing what happened from memory, disk, logs, and network artifacts.",
   location: "Saudi Arabia",
@@ -18,8 +18,8 @@ const SITE = {
   /* ---------- Your accounts ---------- */
   githubUser: "KhaladTech",                   // repos are pulled from here automatically
   mediumUser: "",                             // TODO: e.g. "khaladtech" (without @). Leave "" until you have one
-  email: "",                                  // TODO: your email
-  linkedin: "",                               // TODO: full LinkedIn URL
+  email: "khlaad92@gmail.com",                                  // TODO: your email
+  linkedin: "https://www.linkedin.com/in/khalad-alrayes-8b0a58339/",                               // TODO: full LinkedIn URL
   cv: "",                                     // TODO: e.g. "cv.pdf" after you upload cv.pdf to the repo
 
   /* ---------- Numbers shown under your name (keep 3–4) ---------- */
