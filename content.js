@@ -19,7 +19,8 @@ const SITE = {
   githubUser: "KhaladTech",                   // repos are pulled from here automatically
   mediumUser: "",                             // TODO: e.g. "khaladtech" (without @). Leave "" until you have one
   email: "khlaad92@gmail.com",                                  // TODO: your email
-  linkedin: "https://www.linkedin.com/in/khalad-alrayes-8b0a58339/",                               // TODO: full LinkedIn URL
+  linkedin: "https://www.linkedin.com/in/khalad-alrayes-8b0a58339/",// TODO: full LinkedIn URL
+  medium: "https://medium.com/@khlaad92",
   cv: "",                                     // TODO: e.g. "cv.pdf" after you upload cv.pdf to the repo
 
   /* ---------- Numbers shown under your name (keep 3–4) ---------- */
